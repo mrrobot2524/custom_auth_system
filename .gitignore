@@ -1,0 +1,47 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Virtual Environment
+venv/
+env/
+.venv/
+.env/
+
+# Django
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+__pycache__/
+local_settings.py
+*.py[cod]
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# PostgreSQL / Database
+*.backup
+*.sql
+*.dump
+
+# Logs
+*.log
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# Migrations (optional: if you want to track migrations, remove these)
+*/migrations/*.py
+*/migrations/*.pyc
